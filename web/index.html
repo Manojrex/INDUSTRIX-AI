@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INDUSTRIX AI — Industrial Digital Twin</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside id="sidebar">
+  <div class="logo"><div class="logo-mark">IX</div><div><strong>INDUSTRIX AI</strong><span>Industrial Intelligence</span></div></div>
+  <nav id="nav"></nav>
+  <div class="sim-badge"><span class="dot live"></span> Simulated data mode<br><small>Not connected to real hardware</small></div>
+</aside>
+<main>
+  <header>
+    <div><h1 id="pageTitle">Overview</h1><p id="factoryName">—</p></div>
+    <div class="header-actions">
+      <input id="globalSearch" placeholder="Search machine ID / type…">
+      <button class="btn ghost" id="pauseBtn">⏸ Pause sim</button>
+      <button class="btn danger" id="estopBtn">⛔ Emergency stop</button>
+      <button class="btn primary" id="startAllBtn">▶ Start all</button>
+    </div>
+  </header>
+  <section id="view"></section>
+</main>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

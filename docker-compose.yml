@@ -1,0 +1,12 @@
+services:
+  industrix-ai:
+    build: .
+    container_name: industrix-ai
+    ports:
+      - "8765:8765"
+    volumes:
+      - industrix-data:/app
+    restart: unless-stopped
+
+volumes:
+  industrix-data:

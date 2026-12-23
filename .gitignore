@@ -1,2 +1,10 @@
+# Built binary (download from GitHub Actions artifacts, or build with scripts/build_exe.ps1)
 INDUSTRIX-AI.exe
+industrix-ai
+# Local runtime data
 industrix-data.json
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
