@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" role="img" aria-label="ML results">
+<rect width="1000" height="330" rx="20" fill="#071426"/>
+<text x="500" y="42" text-anchor="middle" font-family="Segoe UI,Arial" font-size="23" font-weight="800" fill="#e7eefb">🧠 Real ML Results — AI4I 2020 (10,000 rows, 80/20 split)</text>
+<text x="36" y="98" font-family="Segoe UI,Arial" font-size="15" fill="#cbd5e1">Random Forest F1</text>
+<rect x="330" y="78" width="560" height="26" rx="13" fill="#16263f"/>
+<rect x="330" y="78" width="0" height="26" rx="13" fill="#22c55e"><animate attributeName="width" values="0;422;422" keyTimes="0;.55;1" dur="3.4s" begin="0.0s" repeatCount="indefinite"/></rect>
+<text x="764" y="97" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#22c55e">0.755</text>
+<text x="36" y="146" font-family="Segoe UI,Arial" font-size="15" fill="#cbd5e1">Random Forest ROC-AUC</text>
+<rect x="330" y="126" width="560" height="26" rx="13" fill="#16263f"/>
+<rect x="330" y="126" width="0" height="26" rx="13" fill="#22d3ee"><animate attributeName="width" values="0;548;548" keyTimes="0;.55;1" dur="3.4s" begin="0.25s" repeatCount="indefinite"/></rect>
+<text x="890" y="145" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#22d3ee">0.979</text>
+<text x="36" y="194" font-family="Segoe UI,Arial" font-size="15" fill="#cbd5e1">Random Forest Accuracy</text>
+<rect x="330" y="174" width="560" height="26" rx="13" fill="#16263f"/>
+<rect x="330" y="174" width="0" height="26" rx="13" fill="#60a5fa"><animate attributeName="width" values="0;552;552" keyTimes="0;.55;1" dur="3.4s" begin="0.5s" repeatCount="indefinite"/></rect>
+<text x="894" y="193" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#60a5fa">0.987</text>
+<text x="36" y="242" font-family="Segoe UI,Arial" font-size="15" fill="#cbd5e1">Logistic Regression ROC-AUC</text>
+<rect x="330" y="222" width="560" height="26" rx="13" fill="#16263f"/>
+<rect x="330" y="222" width="0" height="26" rx="13" fill="#a78bfa"><animate attributeName="width" values="0;497;497" keyTimes="0;.55;1" dur="3.4s" begin="0.75s" repeatCount="indefinite"/></rect>
+<text x="839" y="241" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#a78bfa">0.889</text>
+<text x="36" y="290" font-family="Segoe UI,Arial" font-size="15" fill="#cbd5e1">Logistic Regression F1</text>
+<rect x="330" y="270" width="560" height="26" rx="13" fill="#16263f"/>
+<rect x="330" y="270" width="0" height="26" rx="13" fill="#f59e0b"><animate attributeName="width" values="0;113;113" keyTimes="0;.55;1" dur="3.4s" begin="1.0s" repeatCount="indefinite"/></rect>
+<text x="455" y="289" font-family="Segoe UI,Arial" font-size="15" font-weight="700" fill="#f59e0b">0.203</text>
+<text x="500" y="316" text-anchor="middle" font-family="Segoe UI,Arial" font-size="12.5" fill="#64748b">Failures are only ~3.4% of rows — F1 and ROC-AUC matter more than raw accuracy.</text></svg>

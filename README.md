@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="docs/assets/hero.svg" alt="INDUSTRIX AI — animated 3D factory digital twin" width="100%"/>
+<img src="docs/assets/hero-3d.svg" alt="INDUSTRIX AI — rotating 3D digital twin core with floating glass KPI cards" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Watch+your+factory+live+in+3D+%F0%9F%8F%AD;Inject+a+fault.+Watch+AI+predict+the+failure+%F0%9F%A7%A0;Create+a+work+order.+Heal+the+machine+%F0%9F%94%A7;One+double-click+.exe+%E2%80%94+zero+setup+%E2%9A%A1" alt="Typing animation"/>
 
 ### 🏭 One double-click. A living 3D factory that predicts its own failures.
 
@@ -34,6 +36,10 @@ work order, complete it, and watch the machine heal. That is INDUSTRIX AI.
 | Factory monitoring tools need heavy setup | **One `.exe`** — no Python, Node, database or Docker to install |
 | Dashboards are static charts | **Animated 3D twin** — machines shake, overheat and change colour as faults develop |
 | Engineering docs take hours | **Diagram Studio** generates architecture / IoT / ML diagrams from a sentence |
+
+<div align="center">
+<img src="docs/assets/hero.svg" alt="Animated 3D factory floor — conveyor, motor, CNC, pump, turbine, robot arm" width="100%"/>
+</div>
 
 <div align="center">
 <img src="docs/assets/architecture.svg" alt="How INDUSTRIX AI works" width="92%"/>
@@ -144,6 +150,10 @@ sensor failure, sudden failure, offline, maintenance, repair. Speed control, pau
   confusion matrix · feature importance. Failure-mode columns excluded to prevent label leakage
 - After training, **live machines are scored by the trained model**
 - Upload your own CSV and train on it
+
+<div align="center">
+<img src="docs/assets/ml-results.svg" alt="Animated ML results chart" width="92%"/>
+</div>
 
 | Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
 |---|---|---|---|---|---|
@@ -262,6 +272,29 @@ the UI, as they are here.
   inject overheating fault → machine degrades + alert fires → layout generation
   from natural language → diagram generation → CSV report export
 
+## 🛠 Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=go,js,html,css,docker,github,git,vscode,windows,linux&theme=dark" alt="Tech stack icons"/>
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Manojrex&repo=INDUSTRIX-AI&theme=tokyonight&hide_border=true" alt="INDUSTRIX-AI repo card"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manojrex&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
+</div>
+
+| Layer | Technology |
+|---|---|
+| ⚙️ Backend + simulation + ML | **Go** (standard library only — zero dependencies) |
+| 🎨 Frontend | HTML · CSS · JavaScript · custom isometric **3D canvas renderer** |
+| 🧠 Machine learning | Pure-Go Random Forest · Logistic Regression · Gradient Boosting |
+| 🗄 Data | AI4I 2020 (UCI) embedded · CSV upload · JSON persistence |
+| 📦 Packaging | Single Windows `.exe` · GitHub Actions CI · Docker |
+
+---
+
 ## ❓ FAQ
 
 <details>
@@ -308,3 +341,5 @@ Built by **[Manoj N](https://github.com/Manojrex)** · Bengaluru, India 🇮🇳
 <br/><sub>INDUSTRIX AI — Autonomous Industrial Digital Twin, Predictive Maintenance, 3D Factory Simulation & AI Engineering Platform</sub>
 
 </div>
+
+<img src="docs/assets/wave.svg" alt="Animated wave footer" width="100%"/>
