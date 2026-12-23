@@ -1,0 +1,32 @@
+name: Build Windows EXE
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.23"
+      - name: Test
+        run: go test ./... -v
+      - name: Build INDUSTRIX-AI.exe
+        run: go build -trimpath -ldflags "-s -w" -o INDUSTRIX-AI.exe .
+        env:
+          CGO_ENABLED: "0"
+      - name: Upload exe artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: INDUSTRIX-AI-Windows
+          path: |
+            INDUSTRIX-AI.exe
+            START-INDUSTRIX-AI.bat
+            README.md
